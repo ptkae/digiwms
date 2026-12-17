@@ -1,0 +1,42 @@
+{
+  "name": "digiwms-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "DIGI WMS React.js Frontend + EMQX MQTT over WebSocket (Port 8083)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3000",
+    "dev:sandbox": "node scripts/dev.mjs",
+    "dev:frontend": "node scripts/dev.mjs --frontend-only",
+    "dev:reset": "node scripts/dev.mjs --archive",
+    "dev:seed-packing": "node scripts/dev.mjs --seed-packing",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:orang1": "node --test tests/orang1-api.test.mjs"
+  },
+  "dependencies": {
+    "@tanstack/react-table": "^8.21.3",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "driver.js": "^1.14.0",
+    "jsbarcode": "^3.12.3",
+    "lucide-react": "^0.400.0",
+    "mqtt": "^5.7.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.12.7",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^2.5.4",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4",
+    "vite": "^5.3.1"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true
+  }
+}
